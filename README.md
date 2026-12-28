@@ -48,7 +48,7 @@ Each folder represents a learning milestone, including notebooks, experiments, v
 
 | Day | Project | Topics | Status |
 |---|---|---|---|
-| 01 | [Weather Data Explorer](./Day-01-Weather-Data-Explorer/) | Python, Pandas, statistics, EDA, visualization | ✅ Completed |
+| 01 | [Weather Data Explorer]([./Day-01-Weather-Data-Explorer/](https://github.com/RosarioGLara/Weather-Data-Explorer)) | Python, Pandas, statistics, EDA, visualization | ✅ Completed |
 
 *More projects and experiments will be added as I progress.*
 
